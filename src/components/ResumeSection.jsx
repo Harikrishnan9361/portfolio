@@ -89,7 +89,7 @@ const ResumeSection = () => {
             {/* View Resume Button */}
             <a
               href="c:\Users\vakki\Downloads\Harikrishnan V resume.pdf"
-              target="_blank"
+              target="c:\Users\vakki\Downloads\Harikrishnan V resume.pdf"
               rel="noopener noreferrer"
               className="btn-secondary resume-btn btn-view"
             >
