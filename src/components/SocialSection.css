@@ -1,0 +1,164 @@
+/* Social Section Wrapper */
+.social-section {
+  padding: 6rem 0;
+  position: relative;
+}
+
+/* Social Grid Layout */
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+/* Social Card Container */
+.social-card {
+  position: relative;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 160px;
+  overflow: visible;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  background: rgba(13, 17, 23, 0.7);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-card:hover {
+  border-color: var(--social-color, var(--accent-blue));
+  box-shadow: 0 15px 35px var(--social-glow, rgba(79, 140, 255, 0.3));
+}
+
+/* Tooltip Popup */
+.social-tooltip {
+  position: absolute;
+  top: -42px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.4rem 0.85rem;
+  background: rgba(8, 11, 18, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--social-color, var(--accent-cyan));
+  border-radius: var(--radius-full);
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  color: #ffffff;
+  white-space: nowrap;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.6);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.social-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 8px;
+  height: 8px;
+  background: rgba(8, 11, 18, 0.95);
+  border-right: 1px solid var(--social-color);
+  border-bottom: 1px solid var(--social-color);
+}
+
+/* Card Top Row */
+.social-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.social-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.social-card:hover .social-icon-box {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.arrow-icon {
+  color: var(--text-dim);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-card:hover .arrow-icon {
+  color: #ffffff;
+  transform: translate(3px, -3px);
+}
+
+/* Card Body */
+.social-card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.social-name {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.social-handle {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  transition: color 0.3s ease;
+}
+
+.social-card:hover .social-handle {
+  color: var(--accent-cyan);
+}
+
+/* Hover Gradient Glow Overlay */
+.social-gradient-hover {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+  background: var(--social-gradient);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  z-index: -1;
+}
+
+.social-card:hover .social-gradient-hover {
+  opacity: 0.15;
+}
+
+.social-glow-overlay {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, var(--social-glow, transparent), transparent 70%);
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 992px) {
+  .social-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+  }
+}
