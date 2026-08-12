@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-B-hcVAMW.js";import{t as n}from"./ArticlesSection-aWSIKR8o.js";e();var r=t(),i=()=>(0,r.jsx)(`div`,{className:`articles-page`,children:(0,r.jsx)(n,{})});export{i as default};
