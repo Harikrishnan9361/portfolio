@@ -11,7 +11,7 @@ export const projectsData = [
     image: vahadImg,
     techStack: ['HTML', 'CSS', 'JavaScript', 'Django', 'MySQL'],
     githubUrl: 'https://github.com/Harikrishnan9361/VAHAD-TMS',
-    liveUrl: 'https://hz2w1z8v-8000.inc1.devtunnels.ms/',
+    liveUrl: 'https://vahad-tms1.vercel.app/',
     featured: true,
     category: 'Full Stack Enterprise',
     highlights: ['Destination Search', 'Hotel Bookings', 'User Auth', 'Django ORM'],
