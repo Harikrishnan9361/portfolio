@@ -2,7 +2,7 @@ import vahadImg from '../assets/vahad.png';
 
 export const projectsData = [
   {
-    id: 'vahad-tourist-management',
+    id: 'vahad miliky - Dairy Products Application',
     title: 'VAHAD — Tourist Management System',
     description:
       'A dynamic tourist management system enabling users to discover, explore, and plan visits to tourist destinations through a centralized digital platform.',
@@ -10,8 +10,8 @@ export const projectsData = [
       'VAHAD provides an end-to-end digital travel booking platform. Built with Django MVT architecture, it handles dynamic destination filtering, hotel reservation workflows, user authentication, interactive maps, and MySQL relational database management.',
     image: vahadImg,
     techStack: ['HTML', 'CSS', 'JavaScript', 'Django', 'MySQL'],
-    githubUrl: 'https://github.com/Harikrishnan9361/VAHAD-TMS',
-    liveUrl: 'https://vahad-tms1.vercel.app/',
+    githubUrl: 'https://github.com/Harikrishnan9361/vahad_miliky',
+    liveUrl: 'https://vahad-miliky.vercel.app//',
     featured: true,
     category: 'Full Stack Enterprise',
     highlights: ['Destination Search', 'Hotel Bookings', 'User Auth', 'Django ORM'],
